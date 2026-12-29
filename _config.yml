@@ -2,8 +2,6 @@ title: "Tate Taylor"
 description: "I am Tate Taylor, a Skyrim mod author and Wabbajack modlist curator."
 url: "https://tatetayloroh.com"
 site_name: "Tate Taylor"
-image: "/assets/img/thumbnail.png"
-
 excerpt_separator: "<!-- excerpt-end -->"
 
 collections:
@@ -16,6 +14,7 @@ defaults:
     values:
       layout: "page"
       title: "About Me"
+      image: "/assets/img/thumbnail.png"
   - scope:
       type: "posts"
     values:
