@@ -16,7 +16,6 @@ defaults:
     values:
       layout: "page"
       title: "About Me"
-      image: "/assets/img/thumbnail.png"
   - scope:
       type: "posts"
     values:
